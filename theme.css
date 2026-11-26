@@ -1,0 +1,50 @@
+/* highlight.js classes: https://highlightjs.readthedocs.io/en/latest/css-classes-reference.html */
+
+:root {
+  --code-fg: #d9dbe8;
+  --c-comment: #6c7090;
+  --c-keyword: #c4a7ff;
+  --c-string: #a6e3a1;
+  --c-number: #ffb38a;
+  --c-type: #7fd4ff;
+  --c-function: #82aaff;
+  --c-class: #ffd580;
+  --c-attr: #8bd5ca;
+  --c-tag: #ff8fab;
+  --c-variable: #f2cdcd;
+  --c-regexp: #f5c2e7;
+  --c-punct: #9aa0bd;
+}
+
+/* for copying onto white pages */
+.light {
+  --code-fg: #24292f;
+  --c-comment: #6a737d;
+  --c-keyword: #8839ef;
+  --c-string: #1f7a35;
+  --c-number: #c2410c;
+  --c-type: #0369a1;
+  --c-function: #1d4ed8;
+  --c-class: #a15c07;
+  --c-attr: #0f766e;
+  --c-tag: #be185d;
+  --c-variable: #9f1239;
+  --c-regexp: #a21caf;
+  --c-punct: #57606a;
+}
+
+.hljs-comment, .hljs-quote { color: var(--c-comment); font-style: italic; }
+.hljs-keyword, .hljs-doctag, .hljs-selector-tag { color: var(--c-keyword); }
+.hljs-string, .hljs-template-tag, .hljs-addition { color: var(--c-string); }
+.hljs-number, .hljs-literal { color: var(--c-number); }
+.hljs-built_in, .hljs-type { color: var(--c-type); }
+.hljs-title { color: var(--c-function); }
+.hljs-title.class_, .hljs-selector-class, .hljs-selector-id { color: var(--c-class); }
+.hljs-attr, .hljs-attribute, .hljs-property { color: var(--c-attr); }
+.hljs-name, .hljs-deletion { color: var(--c-tag); }
+.hljs-variable, .hljs-params, .hljs-template-variable { color: var(--c-variable); }
+.hljs-regexp, .hljs-symbol, .hljs-link { color: var(--c-regexp); }
+.hljs-meta, .hljs-tag, .hljs-punctuation, .hljs-operator { color: var(--c-punct); }
+.hljs-subst { color: var(--code-fg); }
+.hljs-section, .hljs-strong { font-weight: bold; }
+.hljs-emphasis { font-style: italic; }

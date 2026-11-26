@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DREAMLIGHT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+  <div class="bokeh"><i></i><i></i><i></i><i></i><i></i></div>
+
+  <main>
+    <header>
+      <h1><span class="prompt">&gt;</span> DREAMLIGHT<span class="cursor">_</span></h1>
+      <div class="controls">
+        <select id="language" aria-label="Language"></select>
+        <label>px <input id="size" type="number" value="14" min="8" max="48" aria-label="Font size"></label>
+        <button id="mode" type="button" title="Copy with dark or light colours">☾&#xFE0E;</button>
+        <button id="copy" type="button">copy</button>
+      </div>
+    </header>
+
+    <div class="editor">
+      <pre><code id="code-output"></code></pre>
+      <textarea id="code-input" wrap="off" spellcheck="false" autocomplete="off" placeholder="// paste code here"></textarea>
+    </div>
+  </main>
+
+  <script src="vendor/highlight.min.js"></script>
+  <script src="languages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
