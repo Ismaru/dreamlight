@@ -157,6 +157,11 @@ h1 .cursor {
   white-space: pre;
 }
 
+/* browsers give <code> its own monospace font, which would break the matching layout above */
+.editor code {
+  font: inherit;
+}
+
 .editor pre {
   overflow: hidden;
   color: var(--code-fg);
